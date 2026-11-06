@@ -36,34 +36,34 @@ O sistema de aviônica do Neblina II é responsável por:
 
 ## Aviônica e sensores
 
-* **[Barômetro BMP280 (`bmp280.h`)](Modulo-BMP280)**  
+* **[Barômetro BMP280 (`bmp280.h`)](BMP280)**  
   Documentação da leitura de pressão e temperatura, verificação de inicialização e cálculo das altitudes relativa e absoluta.
-* **[Unidade Inercial MPU6050 (`mpu6050.h`)](Modulo-MPU6050)**  
+* **[Unidade Inercial MPU6050 (`mpu6050.h`)](MPU6050)**  
   Documentação das leituras de aceleração e velocidade angular nos três eixos, além do estado de inicialização da IMU.
 
 ## Telemetria e comunicação
 
-* **[Módulo LoRa (`lora.h`)](Modulo-LoRa)**  
+* **[Módulo LoRa EBYTE E22-900T30D (`lora.h`)](LoRa)**  
   Documentação da comunicação com o transceptor E22-900M30S, incluindo inicialização, disponibilidade, frequência, largura de banda e envio de pacotes.
-* **[GPS/GNSS NEO-M9N (`gps.h`)](Modulo-GPS)**  
+* **[GPS/GNSS NEO-M9N (`gps.h`)](GPS)**  
   Documentação da aquisição de satélites, latitude, longitude e altitude para monitoramento e telemetria do voo.
 
 ## Armazenamento e dados
 
-* **[Memória Flash (`flash_memory.h`)](Modulo-Flash-Memory)**  
+* **[Memória Flash (`flash_memory.h`)](Flash-Memory)**  
   Documentação do armazenamento não volátil de pacotes de voo, incluindo inicialização, verificação de estado, reset, gravação e leitura dos dados.
 * **[Pacote de Dados de Voo (`launch_settings.h`)](Pacote-de-Dados-de-Voo)**  
   Especifica a estrutura `data_package`, seus 64 bytes, timestamp, posição, altitudes, acelerações, velocidades angulares e status do sistema.
 
 ## Utilitários e configuração
 
-* **[Sistema de Logs (`logs.h`)](Modulo-de-Logs)**  
+* **[Sistema de Logs (`logs.h`)](Logs)**  
   Documentação dos níveis `DEBUG`, `WARNING`, `ERROR` e `INFO`, da função `log_write` e dos macros `LOGD`, `LOGW`, `LOGE` e `LOGI`.
 * **[Pinagem do Hardware (`pins.h`)](Configuracao-de-Pinos)**  
   Reúne o mapeamento dos pinos I2C e SPI do ESP32, incluindo SCL, SDA, MISO, MOSI, clock e chip select da memória Flash.
 * **[Configuração do Firmware (`platformio.ini`)](Configuracao-do-Firmware)**  
   Descreve a placa ESP32, o framework ESP-IDF, a velocidade do monitor serial e as flags de compilação do projeto.
-* **[Interface I2C (`i2c.h`)](Módulo-I2C)**  
+* **[Interface I2C (`i2c.h`)](I2C)**  
   Documentação da configuração compartilhada do barramento I2C, leitura e escrita de registradores e conversão de valores de 16 bits.
 
 ## Desenvolvimento e operação
