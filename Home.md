@@ -40,8 +40,6 @@ O sistema de aviônica do Neblina II é responsável por:
   Documentação da leitura de pressão e temperatura, verificação de inicialização e cálculo das altitudes relativa e absoluta.
 * **[Unidade Inercial MPU6050 (`mpu6050.h`)](Modulo-MPU6050)**  
   Documentação das leituras de aceleração e velocidade angular nos três eixos, além do estado de inicialização da IMU.
-* **[Interface I2C (`i2c.h`)](Modulo-I2C)**  
-  Documentação da configuração compartilhada do barramento I2C, leitura e escrita de registradores e conversão de valores de 16 bits.
 
 ## Telemetria e comunicação
 
@@ -65,6 +63,8 @@ O sistema de aviônica do Neblina II é responsável por:
   Reúne o mapeamento dos pinos I2C e SPI do ESP32, incluindo SCL, SDA, MISO, MOSI, clock e chip select da memória Flash.
 * **[Configuração do Firmware (`platformio.ini`)](Configuracao-do-Firmware)**  
   Descreve a placa ESP32, o framework ESP-IDF, a velocidade do monitor serial e as flags de compilação do projeto.
+* **[Interface I2C (`i2c.h`)](Módulo-I2C)**  
+  Documentação da configuração compartilhada do barramento I2C, leitura e escrita de registradores e conversão de valores de 16 bits.
 
 ## Desenvolvimento e operação
 
